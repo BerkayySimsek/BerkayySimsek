@@ -20,11 +20,9 @@ The code is private. How it was built, with the decisions and mistakes along the
 - A fix is not done until I have reverted it once and watched its test fail.
 - When the same mistake happens twice, I turn it into an automated check. One example is a dead-code scanner, written after a refactor quietly switched off the product analytics for three months while the tests stayed green.
 
-#### Open source
+#### Open source contributions
 
-- [eachlabs/skills #6](https://github.com/eachlabs/skills/pull/6): a check that lists model names used in the skills but missing from the model catalog
-- [awesome-sales-tools #34](https://github.com/ilyaspiridonov/awesome-sales-tools/pull/34): added LinkTrack to the CRM list (merged)
-- [awesome-lead-generation #52](https://github.com/adops-tool/awesome-lead-generation/pull/52): added LinkTrack to the CRM and workflow automation list (merged)
+- [eachlabs/skills #6](https://github.com/eachlabs/skills/pull/6): a check that lists model names used in the skills but missing from the model catalog (in review)
 
 #### Stack
 
