@@ -10,7 +10,7 @@ I designed, built and run [LinkTrack](https://linktrackapp.com/?utm_source=githu
 - **Web app**: Next.js 16, React 19, Tailwind CSS
 - **API**: NestJS 11, PostgreSQL, Prisma
 - Team workspaces with roles, subscription billing with signed webhooks, a public REST API and a Zapier integration
-- 3,600+ automated tests across the API, web app and extension · English and Turkish
+- 4,000+ automated tests across the API, web app and extension, run in CI on every pull request · English and Turkish
 
 The code is private. How it was built, with the decisions and mistakes along the way: [case study](https://linktrackapp.com/case-study?lang=en).
 
@@ -24,6 +24,7 @@ The code is private. How it was built, with the decisions and mistakes along the
 
 - [eachlabs/skills #6](https://github.com/eachlabs/skills/pull/6): a check that lists model names used in the skills but missing from the model catalog
 - [awesome-sales-tools #34](https://github.com/ilyaspiridonov/awesome-sales-tools/pull/34): added LinkTrack to the CRM list (merged)
+- [awesome-lead-generation #52](https://github.com/adops-tool/awesome-lead-generation/pull/52): added LinkTrack to the CRM and workflow automation list (merged)
 
 #### Stack
 
