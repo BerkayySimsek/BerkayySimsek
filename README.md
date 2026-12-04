@@ -10,7 +10,7 @@ I designed, built and run [LinkTrack](https://linktrackapp.com/?utm_source=githu
 - **Web app**: Next.js 16, React 19, Tailwind CSS
 - **API**: NestJS 11, PostgreSQL, Prisma
 - Team workspaces with roles, subscription billing with signed webhooks, a public REST API and a Zapier integration
-- 4,000+ automated tests across the API, web app and extension, run in CI on every pull request · English and Turkish
+- 4,500+ automated tests across the API, web app and extension, run in CI on every pull request · English and Turkish
 
 The code is private. How it was built, with the decisions and mistakes along the way: [case study](https://linktrackapp.com/case-study?lang=en).
 
